@@ -1,0 +1,729 @@
+{
+  "users": [
+    {
+      "user_id": "101",
+      "name": "Rajesh Kumar",
+      "email": "rajesh.kumar@example.com"
+    },
+    {
+      "user_id": "102",
+      "name": "Priya Sharma",
+      "email": "priya.sharma@example.com"
+    },
+    {
+      "user_id": "103",
+      "name": "Amit Patel",
+      "email": "amit.patel@example.com"
+    },
+    {
+      "user_id": "104",
+      "name": "Sneha Reddy",
+      "email": "sneha.reddy@example.com"
+    },
+    {
+      "user_id": "105",
+      "name": "Vikram Singh",
+      "email": "vikram.singh@example.com"
+    },
+    {
+      "user_id": "106",
+      "name": "Ananya Iyer",
+      "email": "ananya.iyer@example.com"
+    },
+    {
+      "user_id": "107",
+      "name": "Karan Mehta",
+      "email": "karan.mehta@example.com"
+    },
+    {
+      "user_id": "108",
+      "name": "Divya Nair",
+      "email": "divya.nair@example.com"
+    },
+    {
+      "user_id": "109",
+      "name": "Arjun Desai",
+      "email": "arjun.desai@example.com"
+    },
+    {
+      "user_id": "110",
+      "name": "Pooja Gupta",
+      "email": "pooja.gupta@example.com"
+    },
+    {
+      "user_id": "123",
+      "name": "John Doe",
+      "email": "john@example.com"
+    },
+    {
+      "user_id": "456",
+      "name": "Jane Smith",
+      "email": "jane@example.com"
+    }
+  ],
+  "orders": [
+    {
+      "order_id": "ORD-2024-001",
+      "user_id": "101",
+      "product_name": "Samsung Galaxy S23",
+      "order_date": "2024-09-15",
+      "delivery_date": "2024-09-18",
+      "status": "delivered",
+      "price": 899.99
+    },
+    {
+      "order_id": "ORD-2024-002",
+      "user_id": "101",
+      "product_name": "Sony WH-1000XM5 Headphones",
+      "order_date": "2024-10-01",
+      "delivery_date": "2024-10-12",
+      "status": "shipped",
+      "price": 399.99
+    },
+    {
+      "order_id": "ORD-2024-003",
+      "user_id": "102",
+      "product_name": "Apple MacBook Pro 14",
+      "order_date": "2024-10-05",
+      "delivery_date": null,
+      "status": "processing",
+      "price": 1999.99
+    },
+    {
+      "order_id": "ORD-2024-004",
+      "user_id": "102",
+      "product_name": "Logitech MX Master 3S",
+      "order_date": "2024-09-20",
+      "delivery_date": "2024-09-23",
+      "status": "delivered",
+      "price": 99.99
+    },
+    {
+      "order_id": "ORD-2024-005",
+      "user_id": "103",
+      "product_name": "Nike Air Max 270",
+      "order_date": "2024-10-08",
+      "delivery_date": null,
+      "status": "cancelled",
+      "price": 150.00
+    },
+    {
+      "order_id": "ORD-2024-006",
+      "user_id": "103",
+      "product_name": "Adidas Ultraboost 22",
+      "order_date": "2024-09-25",
+      "delivery_date": "2024-09-28",
+      "status": "delivered",
+      "price": 180.00
+    },
+    {
+      "order_id": "ORD-2024-007",
+      "user_id": "104",
+      "product_name": "iPhone 15 Pro",
+      "order_date": "2024-10-10",
+      "delivery_date": "2024-10-14",
+      "status": "shipped",
+      "price": 1099.99
+    },
+    {
+      "order_id": "ORD-2024-008",
+      "user_id": "104",
+      "product_name": "AirPods Pro 2",
+      "order_date": "2024-09-30",
+      "delivery_date": "2024-10-02",
+      "status": "delivered",
+      "price": 249.99
+    },
+    {
+      "order_id": "ORD-2024-009",
+      "user_id": "105",
+      "product_name": "Dell XPS 15",
+      "order_date": "2024-10-02",
+      "delivery_date": null,
+      "status": "refund_initiated",
+      "price": 1799.99
+    },
+    {
+      "order_id": "ORD-2024-010",
+      "user_id": "105",
+      "product_name": "LG 27-inch 4K Monitor",
+      "order_date": "2024-09-18",
+      "delivery_date": "2024-09-21",
+      "status": "delivered",
+      "price": 449.99
+    },
+    {
+      "order_id": "ORD-2024-011",
+      "user_id": "106",
+      "product_name": "Levi's 501 Original Jeans",
+      "order_date": "2024-10-06",
+      "delivery_date": null,
+      "status": "processing",
+      "price": 89.99
+    },
+    {
+      "order_id": "ORD-2024-012",
+      "user_id": "106",
+      "product_name": "H&M Cotton T-Shirt Pack",
+      "order_date": "2024-09-22",
+      "delivery_date": "2024-09-25",
+      "status": "delivered",
+      "price": 29.99
+    },
+    {
+      "order_id": "ORD-2024-013",
+      "user_id": "107",
+      "product_name": "PlayStation 5",
+      "order_date": "2024-10-11",
+      "delivery_date": null,
+      "status": "processing",
+      "price": 499.99
+    },
+    {
+      "order_id": "ORD-2024-014",
+      "user_id": "107",
+      "product_name": "Spider-Man 2 PS5 Game",
+      "order_date": "2024-10-11",
+      "delivery_date": null,
+      "status": "processing",
+      "price": 69.99
+    },
+    {
+      "order_id": "ORD-2024-015",
+      "user_id": "108",
+      "product_name": "Kindle Paperwhite",
+      "order_date": "2024-09-28",
+      "delivery_date": "2024-10-01",
+      "status": "delivered",
+      "price": 139.99
+    },
+    {
+      "order_id": "ORD-2024-016",
+      "user_id": "108",
+      "product_name": "Amazon Echo Dot 5th Gen",
+      "order_date": "2024-10-03",
+      "delivery_date": null,
+      "status": "cancelled",
+      "price": 49.99
+    },
+    {
+      "order_id": "ORD-2024-017",
+      "user_id": "109",
+      "product_name": "Canon EOS R6 Camera",
+      "order_date": "2024-09-12",
+      "delivery_date": "2024-09-16",
+      "status": "refunded",
+      "price": 2499.99
+    },
+    {
+      "order_id": "ORD-2024-018",
+      "user_id": "109",
+      "product_name": "Manfrotto Camera Tripod",
+      "order_date": "2024-10-07",
+      "delivery_date": "2024-10-11",
+      "status": "shipped",
+      "price": 179.99
+    },
+    {
+      "order_id": "ORD-2024-019",
+      "user_id": "110",
+      "product_name": "Fitbit Charge 6",
+      "order_date": "2024-10-09",
+      "delivery_date": null,
+      "status": "processing",
+      "price": 159.99
+    },
+    {
+      "order_id": "ORD-2024-020",
+      "user_id": "110",
+      "product_name": "Yoga Mat Premium",
+      "order_date": "2024-09-26",
+      "delivery_date": "2024-09-29",
+      "status": "delivered",
+      "price": 39.99
+    },
+    {
+      "order_id": "ORD-2024-021",
+      "user_id": "101",
+      "product_name": "Bose SoundLink Speaker",
+      "order_date": "2024-08-15",
+      "delivery_date": "2024-08-18",
+      "status": "delivered",
+      "price": 179.99
+    },
+    {
+      "order_id": "ORD-2024-022",
+      "user_id": "102",
+      "product_name": "Samsung 55-inch QLED TV",
+      "order_date": "2024-10-04",
+      "delivery_date": null,
+      "status": "shipped",
+      "price": 899.99
+    },
+    {
+      "order_id": "ORD-2024-023",
+      "user_id": "103",
+      "product_name": "Instant Pot Duo 7-in-1",
+      "order_date": "2024-09-19",
+      "delivery_date": "2024-09-22",
+      "status": "delivered",
+      "price": 89.99
+    },
+    {
+      "order_id": "ORD-2024-024",
+      "user_id": "104",
+      "product_name": "Dyson V15 Vacuum",
+      "order_date": "2024-10-01",
+      "delivery_date": null,
+      "status": "refund_initiated",
+      "price": 649.99
+    },
+    {
+      "order_id": "ORD-2024-025",
+      "user_id": "105",
+      "product_name": "The North Face Jacket",
+      "order_date": "2024-09-10",
+      "delivery_date": "2024-09-14",
+      "status": "delivered",
+      "price": 199.99
+    },
+    {
+      "order_id": "ORD-001",
+      "user_id": "123",
+      "product_name": "Dell XPS Laptop",
+      "order_date": "2024-10-07",
+      "delivery_date": "2024-10-14",
+      "status": "shipped",
+      "price": 1299.99
+    },
+    {
+      "order_id": "ORD-002",
+      "user_id": "123",
+      "product_name": "Wireless Mouse",
+      "order_date": "2024-10-02",
+      "delivery_date": "2024-10-09",
+      "status": "delivered",
+      "price": 29.99
+    },
+    {
+      "order_id": "ORD-003",
+      "user_id": "456",
+      "product_name": "iPhone 15",
+      "order_date": "2024-10-10",
+      "delivery_date": null,
+      "status": "processing",
+      "price": 999.99
+    },
+    {
+      "order_id": "ORD-004",
+      "user_id": "456",
+      "product_name": "AirPods Pro",
+      "order_date": "2024-09-27",
+      "delivery_date": "2024-10-04",
+      "status": "delivered",
+      "price": 249.99
+    }
+  ],
+  "inventory": [
+    {
+      "product_id": "PROD-001",
+      "product_name": "iPhone 15 Pro",
+      "category": "Electronics",
+      "price": 1099.99,
+      "stock_quantity": 45,
+      "warehouse_location": "Mumbai"
+    },
+    {
+      "product_id": "PROD-002",
+      "product_name": "Samsung Galaxy S23 Ultra",
+      "category": "Electronics",
+      "price": 1199.99,
+      "stock_quantity": 32,
+      "warehouse_location": "Delhi"
+    },
+    {
+      "product_id": "PROD-003",
+      "product_name": "AirPods Pro 2",
+      "category": "Electronics",
+      "price": 249.99,
+      "stock_quantity": 120,
+      "warehouse_location": "Mumbai"
+    },
+    {
+      "product_id": "PROD-004",
+      "product_name": "Sony WH-1000XM5 Headphones",
+      "category": "Electronics",
+      "price": 399.99,
+      "stock_quantity": 67,
+      "warehouse_location": "Bangalore"
+    },
+    {
+      "product_id": "PROD-005",
+      "product_name": "Apple MacBook Pro 14",
+      "category": "Electronics",
+      "price": 1999.99,
+      "stock_quantity": 18,
+      "warehouse_location": "Mumbai"
+    },
+    {
+      "product_id": "PROD-006",
+      "product_name": "Dell XPS 15",
+      "category": "Electronics",
+      "price": 1799.99,
+      "stock_quantity": 15,
+      "warehouse_location": "Chennai"
+    },
+    {
+      "product_id": "PROD-007",
+      "product_name": "HP Pavilion Gaming Laptop",
+      "category": "Electronics",
+      "price": 899.99,
+      "stock_quantity": 28,
+      "warehouse_location": "Hyderabad"
+    },
+    {
+      "product_id": "PROD-008",
+      "product_name": "Logitech MX Master 3S",
+      "category": "Accessories",
+      "price": 99.99,
+      "stock_quantity": 156,
+      "warehouse_location": "Mumbai"
+    },
+    {
+      "product_id": "PROD-009",
+      "product_name": "Wireless Mouse",
+      "category": "Accessories",
+      "price": 29.99,
+      "stock_quantity": 234,
+      "warehouse_location": "Delhi"
+    },
+    {
+      "product_id": "PROD-010",
+      "product_name": "Mechanical Keyboard RGB",
+      "category": "Accessories",
+      "price": 79.99,
+      "stock_quantity": 89,
+      "warehouse_location": "Bangalore"
+    },
+    {
+      "product_id": "PROD-011",
+      "product_name": "USB-C Hub 7-in-1",
+      "category": "Accessories",
+      "price": 49.99,
+      "stock_quantity": 145,
+      "warehouse_location": "Chennai"
+    },
+    {
+      "product_id": "PROD-012",
+      "product_name": "Nike Air Max 270",
+      "category": "Footwear",
+      "price": 150.00,
+      "stock_quantity": 76,
+      "warehouse_location": "Mumbai"
+    },
+    {
+      "product_id": "PROD-013",
+      "product_name": "Adidas Ultraboost 22",
+      "category": "Footwear",
+      "price": 180.00,
+      "stock_quantity": 54,
+      "warehouse_location": "Delhi"
+    },
+    {
+      "product_id": "PROD-014",
+      "product_name": "Puma Running Shoes",
+      "category": "Footwear",
+      "price": 89.99,
+      "stock_quantity": 112,
+      "warehouse_location": "Bangalore"
+    },
+    {
+      "product_id": "PROD-015",
+      "product_name": "Converse Chuck Taylor",
+      "category": "Footwear",
+      "price": 65.00,
+      "stock_quantity": 98,
+      "warehouse_location": "Chennai"
+    },
+    {
+      "product_id": "PROD-016",
+      "product_name": "Levi's 501 Original Jeans",
+      "category": "Clothing",
+      "price": 89.99,
+      "stock_quantity": 134,
+      "warehouse_location": "Mumbai"
+    },
+    {
+      "product_id": "PROD-017",
+      "product_name": "H&M Cotton T-Shirt",
+      "category": "Clothing",
+      "price": 19.99,
+      "stock_quantity": 287,
+      "warehouse_location": "Delhi"
+    },
+    {
+      "product_id": "PROD-018",
+      "product_name": "Zara Formal Shirt",
+      "category": "Clothing",
+      "price": 59.99,
+      "stock_quantity": 167,
+      "warehouse_location": "Bangalore"
+    },
+    {
+      "product_id": "PROD-019",
+      "product_name": "The North Face Jacket",
+      "category": "Clothing",
+      "price": 199.99,
+      "stock_quantity": 43,
+      "warehouse_location": "Mumbai"
+    },
+    {
+      "product_id": "PROD-020",
+      "product_name": "Uniqlo Hoodie",
+      "category": "Clothing",
+      "price": 49.99,
+      "stock_quantity": 189,
+      "warehouse_location": "Chennai"
+    },
+    {
+      "product_id": "PROD-021",
+      "product_name": "PlayStation 5",
+      "category": "Electronics",
+      "price": 499.99,
+      "stock_quantity": 12,
+      "warehouse_location": "Mumbai"
+    },
+    {
+      "product_id": "PROD-022",
+      "product_name": "Xbox Series X",
+      "category": "Electronics",
+      "price": 499.99,
+      "stock_quantity": 8,
+      "warehouse_location": "Delhi"
+    },
+    {
+      "product_id": "PROD-023",
+      "product_name": "Nintendo Switch OLED",
+      "category": "Electronics",
+      "price": 349.99,
+      "stock_quantity": 34,
+      "warehouse_location": "Bangalore"
+    },
+    {
+      "product_id": "PROD-024",
+      "product_name": "LG 27-inch 4K Monitor",
+      "category": "Electronics",
+      "price": 449.99,
+      "stock_quantity": 22,
+      "warehouse_location": "Chennai"
+    },
+    {
+      "product_id": "PROD-025",
+      "product_name": "Samsung 55-inch QLED TV",
+      "category": "Electronics",
+      "price": 899.99,
+      "stock_quantity": 16,
+      "warehouse_location": "Mumbai"
+    },
+    {
+      "product_id": "PROD-026",
+      "product_name": "Bose SoundLink Speaker",
+      "category": "Electronics",
+      "price": 179.99,
+      "stock_quantity": 58,
+      "warehouse_location": "Delhi"
+    },
+    {
+      "product_id": "PROD-027",
+      "product_name": "JBL Flip 6 Speaker",
+      "category": "Electronics",
+      "price": 129.99,
+      "stock_quantity": 71,
+      "warehouse_location": "Bangalore"
+    },
+    {
+      "product_id": "PROD-028",
+      "product_name": "Kindle Paperwhite",
+      "category": "Electronics",
+      "price": 139.99,
+      "stock_quantity": 95,
+      "warehouse_location": "Chennai"
+    },
+    {
+      "product_id": "PROD-029",
+      "product_name": "Amazon Echo Dot 5th Gen",
+      "category": "Electronics",
+      "price": 49.99,
+      "stock_quantity": 178,
+      "warehouse_location": "Mumbai"
+    },
+    {
+      "product_id": "PROD-030",
+      "product_name": "Google Nest Hub",
+      "category": "Electronics",
+      "price": 99.99,
+      "stock_quantity": 62,
+      "warehouse_location": "Delhi"
+    },
+    {
+      "product_id": "PROD-031",
+      "product_name": "Canon EOS R6 Camera",
+      "category": "Electronics",
+      "price": 2499.99,
+      "stock_quantity": 7,
+      "warehouse_location": "Mumbai"
+    },
+    {
+      "product_id": "PROD-032",
+      "product_name": "Sony A7 IV Camera",
+      "category": "Electronics",
+      "price": 2499.99,
+      "stock_quantity": 5,
+      "warehouse_location": "Bangalore"
+    },
+    {
+      "product_id": "PROD-033",
+      "product_name": "Manfrotto Camera Tripod",
+      "category": "Accessories",
+      "price": 179.99,
+      "stock_quantity": 41,
+      "warehouse_location": "Chennai"
+    },
+    {
+      "product_id": "PROD-034",
+      "product_name": "Fitbit Charge 6",
+      "category": "Wearables",
+      "price": 159.99,
+      "stock_quantity": 83,
+      "warehouse_location": "Mumbai"
+    },
+    {
+      "product_id": "PROD-035",
+      "product_name": "Apple Watch Series 9",
+      "category": "Wearables",
+      "price": 429.99,
+      "stock_quantity": 36,
+      "warehouse_location": "Delhi"
+    },
+    {
+      "product_id": "PROD-036",
+      "product_name": "Samsung Galaxy Watch 6",
+      "category": "Wearables",
+      "price": 299.99,
+      "stock_quantity": 48,
+      "warehouse_location": "Bangalore"
+    },
+    {
+      "product_id": "PROD-037",
+      "product_name": "Instant Pot Duo 7-in-1",
+      "category": "Home",
+      "price": 89.99,
+      "stock_quantity": 124,
+      "warehouse_location": "Chennai"
+    },
+    {
+      "product_id": "PROD-038",
+      "product_name": "Dyson V15 Vacuum",
+      "category": "Home",
+      "price": 649.99,
+      "stock_quantity": 19,
+      "warehouse_location": "Mumbai"
+    },
+    {
+      "product_id": "PROD-039",
+      "product_name": "Philips Air Fryer XL",
+      "category": "Home",
+      "price": 199.99,
+      "stock_quantity": 67,
+      "warehouse_location": "Delhi"
+    },
+    {
+      "product_id": "PROD-040",
+      "product_name": "Yoga Mat Premium",
+      "category": "Sports",
+      "price": 39.99,
+      "stock_quantity": 201,
+      "warehouse_location": "Bangalore"
+    },
+    {
+      "product_id": "PROD-041",
+      "product_name": "Dumbbells Set 20kg",
+      "category": "Sports",
+      "price": 79.99,
+      "stock_quantity": 87,
+      "warehouse_location": "Chennai"
+    },
+    {
+      "product_id": "PROD-042",
+      "product_name": "Resistance Bands Set",
+      "category": "Sports",
+      "price": 29.99,
+      "stock_quantity": 156,
+      "warehouse_location": "Mumbai"
+    },
+    {
+      "product_id": "PROD-043",
+      "product_name": "Laptop Backpack",
+      "category": "Accessories",
+      "price": 49.99,
+      "stock_quantity": 143,
+      "warehouse_location": "Delhi"
+    },
+    {
+      "product_id": "PROD-044",
+      "product_name": "Travel Suitcase 28-inch",
+      "category": "Accessories",
+      "price": 129.99,
+      "stock_quantity": 52,
+      "warehouse_location": "Bangalore"
+    },
+    {
+      "product_id": "PROD-045",
+      "product_name": "Sunglasses Polarized",
+      "category": "Accessories",
+      "price": 89.99,
+      "stock_quantity": 98,
+      "warehouse_location": "Chennai"
+    },
+    {
+      "product_id": "PROD-046",
+      "product_name": "Blue Denim Jeans",
+      "category": "Clothing",
+      "price": 60.00,
+      "stock_quantity": 0,
+      "warehouse_location": "Mumbai"
+    },
+    {
+      "product_id": "PROD-047",
+      "product_name": "Black Laptop Bag",
+      "category": "Accessories",
+      "price": 35.00,
+      "stock_quantity": 176,
+      "warehouse_location": "Delhi"
+    },
+    {
+      "product_id": "PROD-048",
+      "product_name": "White T-Shirt",
+      "category": "Clothing",
+      "price": 20.00,
+      "stock_quantity": 312,
+      "warehouse_location": "Bangalore"
+    },
+    {
+      "product_id": "PROD-049",
+      "product_name": "Green Sneakers",
+      "category": "Footwear",
+      "price": 55.00,
+      "stock_quantity": 78,
+      "warehouse_location": "Chennai"
+    },
+    {
+      "product_id": "PROD-050",
+      "product_name": "Red Running Shoes",
+      "category": "Footwear",
+      "price": 45.00,
+      "stock_quantity": 124,
+      "warehouse_location": "Mumbai"
+    }
+  ]
+}
